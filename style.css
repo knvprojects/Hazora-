@@ -69,3 +69,20 @@ header{
     margin-bottom: 0px;
     padding-left:5px;
 }
+.first-aid-image{
+    text-align:center;
+    width:40px;
+    height:30px;
+    background-size:cover;
+}
+.first-aid-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border:1px solid lightgray;
+    backround-color:pink;
+    border-radius:20px;
+    margin:35px;
+    padding:25px;
+
+}
