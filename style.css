@@ -24,151 +24,50 @@ header{
     color: #F5F1E8;
     font-size: 14px;
 }
-.floods{
-    background-image: url("https://i.ibb.co/wZpbt6W1/floods-jpg.jpg");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-    font-family: Roboto;
-    border-left: 2px solid white;
-}
-.earthquaks{
-    background-image: url("https://i.ibb.co/BVyTMXkN/earthquakes-jpg.jpg");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.cyclones{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/cyclone.org");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.tsunamis{
-    background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.fire{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/fire.org");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.landslides{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/landslide.org");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.hero{
-    display:grid;
-    grid-template-columns: repeat(3,1fr);
-    grid-template-rows: 1fr 1fr;
-    gap:20px;
-}
-button{
-    border-radius: 10px;
-    padding: 5px;
-    background-color: transparent;
-    color: white;
-    border: 3px solid white;
-}
+
 .about-section {
     background-image: url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
     width: 100%;
     background-size: cover;
-    height: 500px;
+    background-position: center;
+    height:50vh;
     padding:10px;
 
 }
 .about-card{
     display:flex;
     justify-content:space-between;
+    padding-left: 35px;
 }
 .heading{
-    font-size: 25px;
+    font-size: 50px;
     font-family:"Roboto";
     color: #062c50;
     font-weight: bold;
     margin-bottom: 0px;
-    padding-left:5px;
+
 }
 .paragraph{
-    font-size: 16px;
+    font-size: 18px;
     font-family:"Roboto";
     line-height: 1.5;
     color: #101d2b;
     margin-bottom: 18px;
 } 
 .heading3{
-     font-size: 18px;
+     font-size: 20px;
     font-family:"Roboto";
     color: #062c50;
     font-weight: bold;
     margin-bottom: 0px;
     transform: rotate(-10deg);
-    padding-right:5px;
+    padding-right: 25px;
 } 
 .heading4{
-    font-size: 18px;
+    font-size: 25px;
     font-family:"Roboto";
     color: #062c50;
     font-weight: bold;
     margin-bottom: 0px;
-    padding-left:5px;
-}
-.first-aid-image{
-    text-align:center;
-    width:40px;
-    height:30px;
-    background-size:cover;
-}
-.first-aid-section{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    border:1px solid lightgray;
-    backround-color:pink;
-    border-radius:20px;
-    margin:35px;
-    padding:25px;
-
+   
 }
