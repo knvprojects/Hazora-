@@ -24,12 +24,98 @@ header{
     color: #F5F1E8;
     font-size: 14px;
 }
-
+.floods{
+    background-image: url("https://i.ibb.co/wZpbt6W1/floods-jpg.jpg");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+    font-family: Roboto;
+    border-left: 2px solid white;
+}
+.earthquaks{
+    background-image: url("https://i.ibb.co/BVyTMXkN/earthquakes-jpg.jpg");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.cyclones{
+    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/cyclone.org");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.tsunamis{
+    background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.fire{
+    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/fire.org");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.landslides{
+    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/landslide.org");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.hero{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 1fr 1fr;
+    gap:20px;
+}
+button{
+    border-radius: 10px;
+    padding: 5px;
+    background-color: transparent;
+    color: white;
+    border: 3px solid white;
+}
 .about-section {
     background-image: url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
     width: 100%;
     background-size: cover;
-    height:500px;
+    height: 500px;
     padding:10px;
 
 }
