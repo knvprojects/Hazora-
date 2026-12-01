@@ -3,3 +3,24 @@
     margin: 0;
     padding: 0;
 }
+header{
+    background-color: #174c4f;
+    height:65px;
+    padding-right:40px;
+    padding-left: 40px;
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+}
+.logo h1{
+    color:#F5F1E8;
+    font-size:24px;
+}
+.navlinks{
+    display: flex;
+    gap:30px;
+}
+.navlinks a{
+    color: #F5F1E8;
+    font-size: 14px;
+}
