@@ -71,3 +71,35 @@ header{
     margin-bottom: 0px;
    
 }
+.first-aid-image{
+    text-align:center;
+    width:40px;
+    height:30px;
+    background-size:cover;
+}
+.first-aid-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border:1px solid lightgray;
+    background-color:whitesmoke;
+    border-radius:20px;
+    margin:35px;
+    padding:25px;
+    width:90%;
+}
+.first-aid-image img{
+    width: 280px;
+}
+.plus{
+    color: red;
+    font-size: 30px;
+}
+.first-aid-tips {
+    background-color: #dcc2c2;
+    width: 300px;
+    padding: 20px;
+    border-radius: 13px;
+}
+
+
