@@ -347,8 +347,10 @@ header{
     display:grid;
     grid-template-columns: repeat(3,1fr);
     grid-template-rows: 1fr 1fr;
+    align-items: center;
     gap:20px;
     margin: 20px;
+    width: 100%;
 }
 button{
     border-radius: 10px;
@@ -359,6 +361,13 @@ button{
 }
 .mainhero{
     text-align: center;
+}
+.types{
+    text-align: center;
+    font-size: 40px;
+    font-family:"Roboto";
+    color: #062c50;
+    font-weight: bold;
 }
 
 /* Tablet & Mobile Layout */
