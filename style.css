@@ -34,10 +34,14 @@ header{
     color: #F5F1E8;
     font-size: 14px;
 }
+.main-about-section{
+    height:50vh;
+    width:100%;
+}
 
 .about-section {
     background-image: url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
-    width:95%;
+    width:100%;
     background-size: cover;
     background-position: center;
     height:50vh;
@@ -65,13 +69,14 @@ header{
     margin-bottom: 18px;
 } 
 .heading3{
-     font-size: 20px;
+     font-size:28px;
     font-family:"Roboto";
     color: #062c50;
     font-weight: bold;
     margin-bottom: 0px;
     transform: rotate(-10deg);
-    padding-right: 25px;
+    margin-right: 35px;
+    margin-top: 35px;
 } 
 .heading4{
     font-size: 25px;
