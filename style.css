@@ -206,7 +206,7 @@ header{
 
 .helplines-grid {
   display: grid;
-  grid-template-columns: repeat(7, auto);
+  grid-template-columns: repeat(6, auto);
   justify-content: space-between;
   gap: 20px;
 }
@@ -254,9 +254,11 @@ header{
   font-weight: 500;
 }
 
-.swoosh {
-  width: 115px;
-  height: 10px;
+.swoosh-img {
+  width: 130px;
+  height: 24px;
+  object-fit: cover;
+  display: block;
   margin: 0 auto;
   border-top: 2.5px solid #f38020;
   border-radius: 50% 50% 0 0 / 100% 100% 0 0;
