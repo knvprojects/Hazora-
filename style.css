@@ -166,7 +166,7 @@ header{
   align-items: center;
   gap: 32px;
   box-sizing: border-box;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: "Roboto", sans-serif;
 }
 
 /* Left Column: Brand */
@@ -265,8 +265,6 @@ header{
   object-fit: cover;
   display: block;
   margin: 0 auto;
-  border-top: 2.5px solid #f38020;
-  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
   transform: rotate(-4deg);
 }
 /*types of Disasters*/
