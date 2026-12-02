@@ -356,6 +356,9 @@ button{
     color: white;
     border: 3px solid white;
 }
+.mainhero{
+    text-align: center;
+}
 
 /* Tablet & Mobile Layout */
 @media (max-width: 1100px) {
