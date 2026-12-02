@@ -3,14 +3,28 @@
   padding: 0;
   box-sizing: border-box;
 }
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fbf4ec;
+  color: #1d2b3a;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
 .site {
-  background-color: #e6f0fc;  
+  background-color: #0f2742;  
   display: flex;
   justify-content: space-between;
   top: 0;
   align-items: center;
   padding: 12px 40px;
   position: sticky;
+}
+.brand-name {
+  font-size: 30px;
+  font-weight: bold;
+  color:white;
 }
 .b {
   color: #0b2f7a; 
@@ -29,15 +43,9 @@
   font-weight: bold;
   padding: 8px 16px;
   border-radius: 8px;
-}
+} 
 .for-nav a:hover {
   background-color: #cfe2f8;
-}
-.f {
-  background-color: #0b2f7a;
-  color: white;
-  text-align: center;
-  padding: 26px;
 }
 .contacts {
   display: flex;
@@ -193,5 +201,34 @@
 
   .contact-a {
     flex: 1 1 40%;
+    margin-bottom:20px;
+}
   }
+  .f-name{
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+.f-name img{
+  height:70px;
+  width:70px;
+} 
+.f {
+  background-color: #0f2742;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 24px 40px;
+}
+.f-name h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.f p {
+  margin: 0;
+  font-size:14px;
 }
