@@ -68,7 +68,6 @@ header{
     }
 }
 .about-section {
-  /* Soft white gradient overlay keeps dark navy text readable over the background photo */
   background-image: linear-gradient(
       to right,
       rgba(255, 255, 255, 0.9) 0%,
@@ -76,7 +75,7 @@ header{
       rgba(255, 255, 255, 0.35) 100%
     ),
     url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
-  min-height: 75vh; /* Grows automatically on mobile so text never overflows */
+  min-height: 75vh; /
   width: 100%;
   background-size: cover;
   background-position: center;
@@ -89,7 +88,7 @@ header{
 }
 
 .heading {
-  font-size: clamp(32px, 5vw, 50px); /* Scales smoothly from 32px on phones to 50px on desktop */
+  font-size: clamp(32px, 5vw, 50px); 
   color: #062c50;
   font-weight: bold;
   margin-top: 0;
@@ -100,7 +99,7 @@ header{
   font-size: clamp(15px, 1.5vw, 18px);
   line-height: 1.6;
   color: #101d2b;
-  max-width: 650px; /* Keeps lines comfortable to read on wide monitors */
+  max-width: 650px; 
   margin-bottom: 18px;
 }
 
@@ -225,6 +224,7 @@ header{
 @media screen and (max-width: 480px) {
     .about-section {
         padding: 36px 16px;
+        padding-top: 90px;
     }
 
     .card11 {
