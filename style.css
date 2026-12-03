@@ -3,8 +3,13 @@
     margin: 0;
     padding: 0;
 }
+body{
+    width:100%;
+    overflow-x:hidden;
+}
+
 header{
-    background-color: #174c4f;
+    background-color:#0e2439 ;
     height:65px;
 
     padding-right:40px;
@@ -35,7 +40,7 @@ header{
     text-decoration: none;
     font-size: 14px;
 }
-.main-about-section{
+.start-about-section{
     height:50vh;
     width:100%;
 }
@@ -79,7 +84,7 @@ header{
     margin-right: 35px;
     margin-top: 35px;
 } 
-.heading4{
+.ending-about{
     font-size: 25px;
     font-family:"Roboto";
     color: #062c50;
