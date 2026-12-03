@@ -66,14 +66,17 @@ header{
 
 }
 
-/*end of header style*/
+.start-about-section{
+    width:100%;
+    height: 500px;
+}
 
 .about-section {
     background-image: url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
     width:100%;
     background-size: cover;
     background-position: center;
-    height:500px;
+    height:50vh;
     padding:10px;
 
 }
@@ -421,7 +424,7 @@ header{
     padding: 5px;
 }
 .tsunamis{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/tsunali.new");
+    background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
     width: 300px;
     height: 250px;
     background-size: cover;
@@ -465,7 +468,6 @@ header{
     width: 100%;
     margin-left: 60px;
     margin-right: 60px;
-    
 }
 button{
     border-radius: 10px;
