@@ -3,12 +3,9 @@
     margin: 0;
     padding: 0;
 }
-body{
-    width:100%;
-    overflow-x:hidden;
-}
+
 header{
-    background-color: #0e2439;
+    background-color:#0e2439 ;
     height:65px;
 
     padding-right:40px;
