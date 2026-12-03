@@ -270,6 +270,31 @@ header{
   transform: rotate(-4deg);
 }
 /*end of footer styles*/
+
+
+/* Tablet & Mobile Layout */
+@media (max-width: 1100px) {
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .brand,
+  .tagline {
+    border: none;
+    padding: 0;
+    justify-self: start;
+  }
+
+  .helplines-wrapper {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .helplines-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+}
 /*types of Disasters*/
 .floods{
     background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/floods.new");
@@ -371,28 +396,4 @@ button{
     font-family:"Roboto";
     color: #062c50;
     font-weight: bold;
-}
-
-/* Tablet & Mobile Layout */
-@media (max-width: 1100px) {
-  .footer {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .brand,
-  .tagline {
-    border: none;
-    padding: 0;
-    justify-self: start;
-  }
-
-  .helplines-wrapper {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
-  .helplines-grid {
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-  }
 }
