@@ -145,16 +145,14 @@ header{
 }
 /*first-aid-img*/
 .first-aid-image {
-    text-align: center;
-    }
-
-.first-aid-image img {
-    width: 130%;
-    max-width: 280px;
-    border: 4px solid white;
-    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
-
+.first-aid-image img{
+    width: 280px;
+    border: 4px solid white;
+}
 .first-aid-tips {
     background-color: #E8EEF7;
     width: auto;
