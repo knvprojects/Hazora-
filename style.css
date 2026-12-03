@@ -341,6 +341,7 @@ header{
   border-left: 1px solid rgba(255, 255, 255, 0.25);
   text-align: center;
   flex-shrink: 0;
+  font-family: "Roboto";
 }
 
 .tagline p {
@@ -396,7 +397,7 @@ header{
     border-radius: 10px;
     align-content: end;
     padding: 5px;
-    font-family: Roboto;
+    font-family: "Roboto";
     border-left: 2px solid white;
 }
 .earthquaks{
