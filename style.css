@@ -10,8 +10,11 @@ body{
     overflow-x:hidden;
     
 }
-html{
-    scroll-behavior: smooth;
+html, body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 header{
@@ -324,6 +327,52 @@ header{
     .first-aid-section h1 {
         font-size: 23px;
     }
+} 
+@media screen and (max-width: 480px) {
+    .first-aid-section {
+        width: 96%;
+        padding: 15px;
+    }
+
+    .first-aid-section h1 {
+        font-size: 21px;
+    }
+
+    .items li {
+        font-size: 13px;
+    }
+
+    .first-aid-tips h2 {
+        font-size: 22px;
+    }
+
+    .first-aid-tips li {
+        font-size: 14px;
+    }
+
+    .learn {
+        font-size: 13px;
+        padding: 9px 16px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .first-aid-section {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .first-aid-section h1 {
+        font-size: 26px;
+    }
+
+    .first-aid-image img {
+        width: 200px;
+    }
+
+    .first-aid-tips {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
 }
 
 
@@ -335,14 +384,14 @@ header{
   padding: 20px 32px;
   display: flex;
   flex-direction: row;
-  flex-wrap: nowrap;
+  flex-wrap: wrap; /* Allows wrapping instead of forcing horizontal scroll */
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 20px 24px;
   width: 100%;
-  overflow-x:auto;
   box-sizing: border-box;
-  font-family: "Roboto", "sans-serif";
+  font-family: "Roboto", sans-serif;
+  position: relative;
 }
 
 /* Left Column: Brand */
@@ -352,7 +401,6 @@ header{
   gap: 12px;
   padding-right: 24px;
   border-right: 1px solid rgba(255, 255, 255, 0.25);
-  flex-shrink: 0;
 }
 
 .brand-title {
@@ -364,13 +412,14 @@ header{
 }
 
 /* Helplines */
-.helplines-wrapper { 
+.helplines-wrapper {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap; /* Lets label and grid stack neatly on smaller screens */
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex:1;
+  justify-content: center;
+  gap: 16px 24px;
+  flex: 1;
 }
 
 .helplines-label {
@@ -384,10 +433,10 @@ header{
 .helplines-grid {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap; /* Wraps helpline items cleanly onto new rows */
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex: 1;
+  justify-content: center;
+  gap: 16px 24px;
 }
 
 .helpline {
@@ -397,7 +446,7 @@ header{
   white-space: nowrap;
 }
 
-/* white styling on symbols */
+/* White styling on symbols */
 .icon {
   margin: 0;
   font-size: 16px;
@@ -425,15 +474,13 @@ header{
   padding-left: 24px;
   border-left: 1px solid rgba(255, 255, 255, 0.25);
   text-align: center;
-  flex-shrink: 0;
-  font-family: "Roboto";
+  font-family: "Roboto", sans-serif;
 }
 
 .tagline p {
   margin: 0 0 4px 0;
   font-size: 13px;
   font-weight: 500;
-  white-space: nowrap;
 }
 
 .swoosh-img {
@@ -444,32 +491,35 @@ header{
   margin: 0 auto;
   transform: rotate(-4deg);
 }
-/*end of footer styles*/
-
 
 /* Tablet & Mobile Layout */
-@media (max-width: 1100px) {
+@media (max-width: 1150px) {
   .footer {
-    grid-template-columns: 1fr;
-    gap: 24px;
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
   }
 
   .brand,
   .tagline {
     border: none;
     padding: 0;
-    justify-self: start;
   }
 
   .helplines-wrapper {
-    grid-template-columns: 1fr;
-    gap: 16px;
+    flex-direction: column;
+    width: 100%;
   }
 
   .helplines-grid {
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    width: 100%;
+    max-width: 600px;
+    justify-items: center;
   }
 }
+
 /*types of Disasters*/
 .floods{
     background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/floods.new");
