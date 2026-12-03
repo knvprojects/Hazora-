@@ -232,6 +232,52 @@ header{
     .first-aid-section h1 {
         font-size: 23px;
     }
+} 
+@media screen and (max-width: 480px) {
+    .first-aid-section {
+        width: 96%;
+        padding: 15px;
+    }
+
+    .first-aid-section h1 {
+        font-size: 21px;
+    }
+
+    .items li {
+        font-size: 13px;
+    }
+
+    .first-aid-tips h2 {
+        font-size: 22px;
+    }
+
+    .first-aid-tips li {
+        font-size: 14px;
+    }
+
+    .learn {
+        font-size: 13px;
+        padding: 9px 16px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .first-aid-section {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .first-aid-section h1 {
+        font-size: 26px;
+    }
+
+    .first-aid-image img {
+        width: 200px;
+    }
+
+    .first-aid-tips {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
 }
 
 
