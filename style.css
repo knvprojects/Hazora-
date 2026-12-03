@@ -15,6 +15,7 @@ html, body {
   padding: 0;
   max-width: 100%;
   overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 
 header{
@@ -54,7 +55,6 @@ header{
     font-size: 14px;
 }
 
-/*media queries to header*/
 @media(max-width:1100px){
     header{
         padding: 0px 20px;
@@ -68,47 +68,168 @@ header{
     }
 }
 .about-section {
-    background-image: url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
-    height: 80vh;
-    width:100%;
-    background-size: cover;
-    background-position: center;
+  /* Soft white gradient overlay keeps dark navy text readable over the background photo */
+  background-image: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.9) 0%,
+      rgba(255, 255, 255, 0.75) 55%,
+      rgba(255, 255, 255, 0.35) 100%
+    ),
+    url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
+  min-height: 75vh; /* Grows automatically on mobile so text never overflows */
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  padding: 60px 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
 }
 
-.heading{
-    font-size: 50px;
-    font-family:"Roboto";
-    color: #062c50;
-    font-weight: bold;
-    padding-top:70px;
-    
+.heading {
+  font-size: clamp(32px, 5vw, 50px); /* Scales smoothly from 32px on phones to 50px on desktop */
+  color: #062c50;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
 
+.paragraph {
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.6;
+  color: #101d2b;
+  max-width: 650px; /* Keeps lines comfortable to read on wide monitors */
+  margin-bottom: 18px;
 }
-.paragraph{
-    font-size: 18px;
-    font-family:"Roboto";
-    line-height: 1.5;
-    color: #101d2b;
-    margin-bottom: 18px;
-} 
-.heading3{
-     font-size:28px;
-    font-family:"Roboto";
-    color: #12116f;
-    font-weight: bold;
-    
-   
-} 
-.card11{
-    margin-left: 20px;
+
+.heading3 {
+  font-size: clamp(20px, 2.5vw, 28px);
+  color: #12116f;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 12px;
 }
-.ending-about{
-    font-size: 25px;
-    font-family:"Roboto";
-    color: #062c50;
-    font-weight: bold;
-    margin-bottom: 0px;
-   
+
+.card11 {
+  margin-left: 20px;
+  max-width: 650px;
+}
+
+.ending-about {
+  font-size: clamp(18px, 2.2vw, 25px);
+  color: #062c50;
+  font-weight: bold;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 1024px) {
+    .about-section {
+        height: 70vh;
+        min-height: auto;
+        padding: 50px 24px;
+        background-position: center;
+        background-image: linear-gradient(
+            rgba(255, 255, 255, 0.85),
+            rgba(255, 255, 255, 0.85)
+        ), url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
+    }
+
+    .heading {
+        font-size: 42px;
+        padding-top: 60px;
+    }
+
+    .heading3 {
+        font-size: 24px;
+    }
+
+    .paragraph {
+        font-size: 17px;
+    }
+
+    .card11 {
+        margin-left: 18px;
+    }
+
+    .ending-about {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .about-section {
+        height: 65vh;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .heading {
+        font-size: 34px;
+        padding-top: 50px;
+    }
+
+    .heading3 {
+        font-size: 21px;
+    }
+
+    .paragraph {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .card11 {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .ending-about {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .about-section {
+        height: 55vh;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .heading {
+        font-size: 28px;
+        padding-top: 40px;
+    }
+
+    .heading3 {
+        font-size: 18px;
+    }
+
+    .paragraph {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .card11 {
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+
+    .ending-about {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-section {
+        padding: 36px 16px;
+    }
+
+    .card11 {
+        margin-left: 10px;
+    }
 }
 .plus{
     color: red;
@@ -117,103 +238,116 @@ header{
 /*first-aid-section*/
 /*Manideep Chinka*/
 .first-aid-section {
-    display: grid;
-    grid-template-columns: 1.2fr 0.9fr 1fr;
-    align-items: center;
-    gap: 35px;
-    border: 1px solid #DCE4ED;
-    background-color: #F4F7FA;
-    border-radius: 20px;
-    margin: 30px auto;
-    padding: 30px;
-    width: 94%;
-    box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr 1fr;
+  align-items: center;
+  gap: 35px;
+  border: 1px solid #dce4ed;
+  background-color: #f4f7fa;
+  border-radius: 20px;
+  margin: 30px auto;
+  padding: 30px;
+  width: 94%;
+  max-width: 1200px;
+  box-sizing: border-box;
 }
 
 .first-aid-section h1 {
-    font-family:  "Roboto", "sans-serif";
-    font-size: 36px;
-    color: #172554;
-    margin-bottom: 15px;
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(24px, 3vw, 36px);
+  color: #172554;
+  margin-top: 0;
+  margin-bottom: 15px;
 }
 
 .first-aid-section p {
-    font-size: 20px;
-    line-height: 1.6;
-    margin-bottom: 20px;
-    color:#475569;
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #475569;
 }
 
 .items {
-    display: flex;
-    gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
 .items ul {
-    padding-left: 20px;
-    margin: 0;
+  padding-left: 20px;
+  margin: 0;
 }
 
 .items li {
-    font-size: 18px;
-    font-family: "Roboto", "sans-serif";
-    margin-bottom: 13px;
-    line-height: 1.4;
-    color:#475569;
+  font-size: clamp(15px, 1.3vw, 18px);
+  font-family: "Roboto", sans-serif;
+  margin-bottom: 12px;
+  line-height: 1.4;
+  color: #475569;
 }
-/*first-aid-img*/
+
+/* First Aid Image */
 .first-aid-image {
-    text-align: center;
-    }
+  text-align: center;
+}
 
 .first-aid-image img {
-    width: 130%;
-    max-width: 280px;
-    border: 4px solid white;
-    border-radius: 8px;
+  width: 100%;        /* Fits cleanly inside its column without overflowing */
+  max-width: 280px;
+  height: auto;
+  border: 4px solid white;
+  border-radius: 12px;
+  box-sizing: border-box;
 }
 
+/* First Aid Tips Card */
 .first-aid-tips {
-    background-color: #E8EEF7;
-    width: auto;
-    padding: 25px;
-    border-radius: 15px;
-    box-sizing: border-box;
+  background-color: #e8eef7;
+  width: 100%;
+  padding: 25px;
+  border-radius: 15px;
+  box-sizing: border-box;
 }
 
 .first-aid-tips h2 {
-    font-family: "Roboto", "sans-serif";
-    font-size: 32px;
-    color: #172554;
-    margin-bottom: 15px;
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(22px, 2.5vw, 32px);
+  color: #172554;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.first-aid-tips ul {
+  padding-left: 20px;
+  margin: 0 0 15px 0;
 }
 
 .first-aid-tips li {
-    font-family: "Roboto", "sans-serif";
-    font-size: 17px;
-    line-height: 1.7;
-    color:#475569;
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(14px, 1.2vw, 17px);
+  line-height: 1.7;
+  color: #475569;
 }
 
 .learn {
-    background-color: #d32f2f;
-    color: white;
-    text-decoration: none;
-    border-radius: 20px;
-    font-size: 14px;
-    padding: 10px 20px;
-    display: inline-block;
-    margin-top: 10px;
+  background-color: #d32f2f;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  display: inline-block;
+  margin-top: 10px;
 }
 
-/*media queries for first-aid-section*/
+/* 1. Tablet & Small Laptop (769px – 1024px) */
 @media screen and (max-width: 1024px) {
-    .first-aid-section {
-        width: 90%;
-        margin: 25px auto;
-        padding: 20px;
-        gap: 20px;
-    }
+  .first-aid-section {
+    grid-template-columns: 1.2fr 0.8fr; /* Text + Image side-by-side */
+    padding: 24px;
+    gap: 24px;
+  }
 
     .first-aid-image img {
         width: 220px;
@@ -278,6 +412,44 @@ header{
         width: 100%;
     }
 }
+
+/* 2. Small Tablets & Large Phones (481px – 768px) */
+@media screen and (max-width: 768px) {
+  .first-aid-section {
+    grid-template-columns: 1fr; /* Stacks all 3 sections cleanly */
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .first-aid-image img {
+    max-width: 240px;
+  }
+}
+
+/* 3. Mobile Phones (up to 480px) */
+@media screen and (max-width: 480px) {
+  .first-aid-section {
+    width: 94%;
+    margin: 20px auto;
+    padding: 16px;
+    border-radius: 15px;
+  }
+
+  .items {
+    flex-direction: column; /* Stacks dual bullet lists into one clean list */
+    gap: 0;
+  }
+
+  .first-aid-tips {
+    padding: 18px;
+  }
+
+  .learn {
+    font-size: 13px;
+    padding: 9px 18px;
+  }
+}
+
 
 
 /*footer_styles*/
@@ -425,41 +597,146 @@ header{
 }
 
 /*types of Disasters*/
+.floods{
+    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/floods.new");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+    font-family: "Roboto";
+    border-left: 2px solid white;
+}
+.earthquaks{
+    background-image: url("https://i.ibb.co/BVyTMXkN/earthquakes-jpg.jpg");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.cyclones{
+    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/cyclone.org");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.tsunamis{
+    background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.fire{
+    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/fire.org");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.landslides{
+    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/landslide.org");
+    width: 300px;
+    height: 250px;
+    background-size: cover;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    align-content: end;
+    padding: 5px;
+}
+.hero{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 1fr 1fr;
+    gap:30px;
+    margin: 20px;
+    width: 100%;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+button{
+    border-radius: 10px;
+    padding: 5px;
+    background-color: transparent;
+    color: white;
+    border: 3px solid white;
+}
+.mainhero{
+    text-align: center;
+}
+.types{
+    text-align: center;
+    font-size: 40px;
+    font-family:"Roboto";
+    color: #062c50;
+    font-weight: bold;
+
+/*types of Disasters*/
+/* Disaster Section */
 .mainhero {
+  width: 100%;
+  padding: 24px 16px; /* Equal space on left and right edges */
   text-align: center;
-  padding: 20px 16px;
   box-sizing: border-box;
+  overflow-x: hidden;
 }
 
 .types {
   text-align: center;
-  font-size: clamp(28px, 4vw, 40px); /* Scales smoothly from mobile to desktop */
+  font-size: clamp(28px, 4vw, 40px);
   font-family: "Roboto", sans-serif;
   color: #062c50;
   font-weight: bold;
+  margin-top: 0;
   margin-bottom: 24px;
 }
 
-/* Responsive Grid Container */
 .hero {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 24px;
   width: 100%;
-  max-width: 1100px; 
-  margin:  20px;    
+  max-width: 1100px; /* Keeps cards neatly grouped on extra-wide screens */
+  margin:  20px;    /* Centers the grid without horizontal overflow */
   box-sizing: border-box;
 }
 
-/* Shared Card Styles */
 .floods,
 .earthquaks,
 .cyclones,
 .tsunamis,
 .fire,
 .landslides {
-  width: 100%;     
+  width: 100%;       /* Fills the flexible grid column cleanly */
   height: 240px;
+  margin: 0;
   background-size: cover;
   background-position: center;
   color: white;
@@ -473,33 +750,32 @@ header{
   padding: 16px;
   box-sizing: border-box;
   font-family: "Roboto", sans-serif;
-  box-shadow: inset 0 -70px 50px -20px rgba(0, 0, 0, 0.7); /* Ensures white text stays readable */
+  box-shadow: inset 0 -70px 50px -20px rgba(0, 0, 0, 0.7);
 }
 
-/* Individual Background Images */
 .floods {
-  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/floods.new");
+  background-image: url("https://cloudinary.com");
   border-left: 2px solid white;
 }
 
 .earthquaks {
-  background-image: url("https://i.ibb.co/BVyTMXkN/earthquakes-jpg.jpg");
+  background-image: url("https://ibb.co");
 }
 
 .cyclones {
-  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/cyclone.org");
+  background-image: url("https://cloudinary.com");
 }
 
 .tsunamis {
-  background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
+  background-image: url("https://ibb.co");
 }
 
 .fire {
-  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/fire.org");
+  background-image: url("https://cloudinary.com");
 }
 
 .landslides {
-  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/landslide.org");
+  background-image: url("https://cloudinary.com");
 }
 
 .hero button {
@@ -517,10 +793,16 @@ header{
   background-color: rgba(255, 255, 255, 0.2);
 }
 
+/* Small Mobile Adjustment */
 @media (max-width: 480px) {
+  .mainhero {
+    padding: 16px; /* Even 16px gap on both left and right sides */
+  }
+
   .hero {
-    grid-template-columns: 1fr; 
+    grid-template-columns: 1fr; /* 1 full-width card per row on small phones */
     gap: 16px;
+    margin: 0;
   }
 
   .floods,
@@ -531,4 +813,6 @@ header{
   .landslides {
     height: 200px;
   }
+}
+
 }
