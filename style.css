@@ -3,8 +3,15 @@
     margin: 0;
     padding: 0;
 }
+/*starting of header style*/
+/*Nalam Sathvika*/
+body{
+    width:100%;
+    overflow-x:hidden;
+}
+
 header{
-    background-color: #174c4f;
+    background-color:#0e2439 ;
     height:65px;
 
     padding-right:40px;
@@ -35,10 +42,8 @@ header{
     text-decoration: none;
     font-size: 14px;
 }
-.main-about-section{
-    height:50vh;
-    width:100%;
-}
+
+/*end of header style*/
 
 .about-section {
     background-image: url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
@@ -79,7 +84,7 @@ header{
     margin-right: 35px;
     margin-top: 35px;
 } 
-.heading4{
+.ending-about{
     font-size: 25px;
     font-family:"Roboto";
     color: #062c50;
@@ -216,29 +221,34 @@ header{
 .footer {
   background-color: #0e2439;
   color: #ffffff;
-  padding: 24px 40px;
-  display: grid;
-  grid-template-columns: auto 1fr auto;
+  padding: 20px 32px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 32px;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  overflow-x:auto;
   box-sizing: border-box;
   font-family: "Roboto", sans-serif;
 }
 
 /* Left Column: Brand */
 .brand {
-  display: grid;
-  grid-auto-flow: column;
+  display: flex;
   align-items: center;
   gap: 12px;
-  padding-right: 32px;
+  padding-right: 24px;
   border-right: 1px solid rgba(255, 255, 255, 0.25);
+  flex-shrink: 0;
 }
 
 /* Shield Logo */
 .shield-logo {
   width: 24px;
   height: 28px;
+  flex-shrink: 0;
   background: linear-gradient(125deg, #f38020 52%, #ffffff 52%);
   border-radius: 3px 3px 14px 14px;
 }
@@ -248,14 +258,17 @@ header{
   font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.4px;
+  white-space: nowrap;
 }
 
 /* Helplines */
-.helplines-wrapper {
-  display: grid;
-  grid-template-columns: auto 1fr;
+.helplines-wrapper { 
+  display: flex;
+  flex-direction: row;
   align-items: center;
+  justify-content: space-between;
   gap: 24px;
+  flex:1;
 }
 
 .helplines-label {
@@ -263,20 +276,23 @@ header{
   font-size: 13px;
   color: #e2e8f0;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .helplines-grid {
-  display: grid;
-  grid-template-columns: repeat(6, auto);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
   justify-content: space-between;
   gap: 20px;
+  flex: 1;
 }
 
 .helpline {
-  display: grid;
-  grid-template-columns: auto 1fr;
+  display: flex;
   align-items: center;
   gap: 8px;
+  white-space: nowrap;
 }
 
 /* white styling on symbols */
@@ -304,15 +320,17 @@ header{
 
 /* Right Column: Tagline */
 .tagline {
-  padding-left: 32px;
+  padding-left: 24px;
   border-left: 1px solid rgba(255, 255, 255, 0.25);
   text-align: center;
+  flex-shrink: 0;
 }
 
 .tagline p {
   margin: 0 0 4px 0;
   font-size: 13px;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .swoosh-img {
@@ -324,6 +342,31 @@ header{
   transform: rotate(-4deg);
 }
 /*end of footer styles*/
+
+
+/* Tablet & Mobile Layout */
+@media (max-width: 1100px) {
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .brand,
+  .tagline {
+    border: none;
+    padding: 0;
+    justify-self: start;
+  }
+
+  .helplines-wrapper {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .helplines-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+}
 /*types of Disasters*/
 .floods{
     background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/floods.new");
@@ -425,6 +468,7 @@ button{
     font-family:"Roboto";
     color: #062c50;
     font-weight: bold;
+
 }
 
 /* Tablet & Mobile Layout */
@@ -449,4 +493,18 @@ button{
   .helplines-grid {
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   }
+}
+/*media queries to header*/
+@media(max-width:1100px){
+    header{
+        padding: 0px 20px;
+    }
+    .navlinks{
+        gap: 20px;
+    }
+    .logo img{
+        height: 35px;
+        width: 35px;
+    }
+
 }
