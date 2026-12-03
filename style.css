@@ -162,29 +162,34 @@ header{
 .footer {
   background-color: #0e2439;
   color: #ffffff;
-  padding: 24px 40px;
-  display: grid;
-  grid-template-columns: auto 1fr auto;
+  padding: 20px 32px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 32px;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  overflow-x:auto;
   box-sizing: border-box;
   font-family: "Roboto", sans-serif;
 }
 
 /* Left Column: Brand */
 .brand {
-  display: grid;
-  grid-auto-flow: column;
+  display: flex;
   align-items: center;
   gap: 12px;
-  padding-right: 32px;
+  padding-right: 24px;
   border-right: 1px solid rgba(255, 255, 255, 0.25);
+  flex-shrink: 0;
 }
 
 /* Shield Logo */
 .shield-logo {
   width: 24px;
   height: 28px;
+  flex-shrink: 0;
   background: linear-gradient(125deg, #f38020 52%, #ffffff 52%);
   border-radius: 3px 3px 14px 14px;
 }
@@ -194,14 +199,17 @@ header{
   font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.4px;
+  white-space: nowrap;
 }
 
 /* Helplines */
-.helplines-wrapper {
-  display: grid;
-  grid-template-columns: auto 1fr;
+.helplines-wrapper { 
+  display: flex;
+  flex-direction: row;
   align-items: center;
+  justify-content: space-between;
   gap: 24px;
+  flex:1;
 }
 
 .helplines-label {
@@ -209,20 +217,23 @@ header{
   font-size: 13px;
   color: #e2e8f0;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .helplines-grid {
-  display: grid;
-  grid-template-columns: repeat(6, auto);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
   justify-content: space-between;
   gap: 20px;
+  flex: 1;
 }
 
 .helpline {
-  display: grid;
-  grid-template-columns: auto 1fr;
+  display: flex;
   align-items: center;
   gap: 8px;
+  white-space: nowrap;
 }
 
 /* white styling on symbols */
@@ -250,15 +261,17 @@ header{
 
 /* Right Column: Tagline */
 .tagline {
-  padding-left: 32px;
+  padding-left: 24px;
   border-left: 1px solid rgba(255, 255, 255, 0.25);
   text-align: center;
+  flex-shrink: 0;
 }
 
 .tagline p {
   margin: 0 0 4px 0;
   font-size: 13px;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .swoosh-img {
