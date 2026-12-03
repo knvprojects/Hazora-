@@ -449,7 +449,7 @@ header{
   gap: 24px;
   width: 100%;
   max-width: 1100px; /* Keeps cards neatly grouped on extra-wide screens */
-  margin: 0 auto;    /* Centers the grid without horizontal overflow */
+  margin:  20px;    /* Centers the grid without horizontal overflow */
   box-sizing: border-box;
 }
 
