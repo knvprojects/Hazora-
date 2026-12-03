@@ -429,115 +429,112 @@ header{
 }
 
 /*types of Disasters*/
-.floods{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/floods.new");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-    font-family: "Roboto";
-    border-left: 2px solid white;
+.mainhero {
+  text-align: center;
+  padding: 20px 16px;
+  box-sizing: border-box;
 }
-.earthquaks{
-    background-image: url("https://i.ibb.co/BVyTMXkN/earthquakes-jpg.jpg");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.cyclones{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/cyclone.org");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.tsunamis{
-    background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.fire{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/fire.org");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.landslides{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/landslide.org");
-    width: 300px;
-    height: 250px;
-    background-size: cover;
-    color:white;
-    font-weight: bold;
-    text-align: center;
-    border-radius: 10px;
-    align-content: end;
-    padding: 5px;
-}
-.hero{
-    display:grid;
-    grid-template-columns: repeat(3,1fr);
-    grid-template-rows: 1fr 1fr;
-    gap:30px;
-    margin: 20px;
-    width: 100%;
-    margin-left: 60px;
-    margin-right: 60px;
-}
-button{
-    border-radius: 10px;
-    padding: 5px;
-    background-color: transparent;
-    color: white;
-    border: 3px solid white;
-}
-.mainhero{
-    text-align: center;
-}
-.types{
-    text-align: center;
-    font-size: 40px;
-    font-family:"Roboto";
-    color: #062c50;
-    font-weight: bold;
 
+.types {
+  text-align: center;
+  font-size: clamp(28px, 4vw, 40px); /* Scales smoothly from mobile to desktop */
+  font-family: "Roboto", sans-serif;
+  color: #062c50;
+  font-weight: bold;
+  margin-bottom: 24px;
 }
-@media(max-width:1100px){
-    .hero{
-        grid-template-columns: repeat(2,1fr);
-        grid-template-rows: 1fr 1fr 1fr;
-        gap:10px;
-    }
-    .floods,.earthquaks,.cyclones,.tsunamis,.fire,.landslides{
-        width: 250px;
-        height: 200px;
-    }}
+
+/* Responsive Grid Container */
+.hero {
+  display: grid;
+  /* Automatically fits 3 columns on desktop, 2 on tablet, and 1 on mobile */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px; /* Keeps cards neatly grouped on extra-wide screens */
+  margin: 0 auto;    /* Centers the grid without horizontal overflow */
+  box-sizing: border-box;
+}
+
+/* Shared Card Styles */
+.floods,
+.earthquaks,
+.cyclones,
+.tsunamis,
+.fire,
+.landslides {
+  width: 100%;       /* Fills the flexible grid column cleanly */
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 16px;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  box-shadow: inset 0 -70px 50px -20px rgba(0, 0, 0, 0.7); /* Ensures white text stays readable */
+}
+
+/* Individual Background Images */
+.floods {
+  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/floods.new");
+  border-left: 2px solid white;
+}
+
+.earthquaks {
+  background-image: url("https://i.ibb.co/BVyTMXkN/earthquakes-jpg.jpg");
+}
+
+.cyclones {
+  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/cyclone.org");
+}
+
+.tsunamis {
+  background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
+}
+
+.fire {
+  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/fire.org");
+}
+
+.landslides {
+  background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/landslide.org");
+}
+
+.hero button {
+  margin-top: 8px;
+  border-radius: 10px;
+  padding: 6px 16px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Small Mobile Adjustment */
+@media (max-width: 480px) {
+  .hero {
+    grid-template-columns: 1fr; /* 1 full-width card per row on small phones */
+    gap: 16px;
+  }
+
+  .floods,
+  .earthquaks,
+  .cyclones,
+  .tsunamis,
+  .fire,
+  .landslides {
+    height: 200px;
+  }
+}
