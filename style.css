@@ -73,7 +73,7 @@ header{
     width:100%;
     background-size: cover;
     background-position: center;
-    height:500px;
+    height:50vh;
     padding:10px;
 
 }
@@ -136,7 +136,7 @@ header{
 }
 
 .first-aid-section h1 {
-    font-family: "Roboto","sans-serif";
+    font-family: Arial, sans-serif;
     font-size: 36px;
     color: #172554;
     margin-bottom: 15px;
@@ -161,7 +161,7 @@ header{
 
 .items li {
     font-size: 18px;
-    font-family:"Roboto","sans-serif";
+    font-family: Arial, sans-serif;
     margin-bottom: 13px;
     line-height: 1.4;
     color:#475569;
@@ -187,14 +187,14 @@ header{
 }
 
 .first-aid-tips h2 {
-   font-family:"Roboto","sans-serif";
+    font-family: Arial, sans-serif;
     font-size: 32px;
     color: #172554;
     margin-bottom: 15px;
 }
 
 .first-aid-tips li {
-    font-family: "Roboto", "sans-serif";
+    font-family: Arial, sans-serif;
     font-size: 17px;
     line-height: 1.7;
     color:#475569;
@@ -421,7 +421,7 @@ header{
     padding: 5px;
 }
 .tsunamis{
-    background-image: url("https://res.cloudinary.com/cwlyl9ck/image/upload/f_auto,q_auto/tsunali.new");
+    background-image: url("https://i.ibb.co/wNDCJZNN/tsunamis-org.webp");
     width: 300px;
     height: 250px;
     background-size: cover;
@@ -465,7 +465,6 @@ header{
     width: 100%;
     margin-left: 60px;
     margin-right: 60px;
-    
 }
 button{
     border-radius: 10px;
