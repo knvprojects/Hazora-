@@ -66,31 +66,23 @@ header{
 
 }
 
-.start-about-section{
-    width:100%;
-    height: 500px;
-}
+
 
 .about-section {
     background-image: url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
+    height: 80vh;
     width:100%;
     background-size: cover;
     background-position: center;
-    height: 500px;;
-    padding:10px;
+}
 
-}
-.about-card{
-    display:flex;
-    justify-content:space-between;
-    padding-left: 35px;
-}
 .heading{
     font-size: 50px;
     font-family:"Roboto";
     color: #062c50;
     font-weight: bold;
-    margin-bottom: 0px;
+    padding-top: 100px;
+    
 
 }
 .paragraph{
@@ -103,13 +95,14 @@ header{
 .heading3{
      font-size:28px;
     font-family:"Roboto";
-    color: #062c50;
+    color: #12116f;
     font-weight: bold;
-    margin-bottom: 0px;
-    transform: rotate(-10deg);
-    margin-right: 35px;
-    margin-top: 35px;
+    
+   
 } 
+.card11{
+    margin-left: 20px;
+}
 .ending-about{
     font-size: 25px;
     font-family:"Roboto";
@@ -257,7 +250,7 @@ header{
   width: 100%;
   overflow-x:auto;
   box-sizing: border-box;
-  font-family: "Roboto", sans-serif;
+  font-family: "Roboto", "sans-serif";
 }
 
 /* Left Column: Brand */
