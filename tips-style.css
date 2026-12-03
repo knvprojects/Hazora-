@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
 body {
-  font-family: "Roboto", sans-serif;
+  font-family: "Roboto", "sans-serif";
   background-color: #fbf4ec;
   color: #1d2b3a;
   min-height: 100vh;
@@ -165,11 +165,16 @@ body {
     color:#0f2742;
     font-size: 26px;
     margin-bottom: 16px;
+    margin-left: 10px;
+    margin: 10px;
 }
 .learn-block h2 {
   color: #0f2742;
   font-size: 26px;
   margin-bottom: 16px;
+  margin-left: 10px;
+  margin: 10px;
+
 }
 
 .learn-basic{
