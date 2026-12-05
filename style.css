@@ -67,6 +67,7 @@ header{
         width: 35px;
     }
 }
+/*end of header style*/
 .about-section {
   background-image: linear-gradient(
       to right,
@@ -75,7 +76,7 @@ header{
       rgba(255, 255, 255, 0.35) 100%
     ),
     url("https://cdn.phototourl.com/anon/2026-12-01-cc026257-9bfb-4f00-ae46-3463b665d2c1.jpg");
-  min-height: 75vh; /
+  min-height: 75vh; 
   width: 100%;
   background-size: cover;
   background-position: center;
@@ -676,10 +677,10 @@ header{
     grid-template-columns: repeat(3,1fr);
     grid-template-rows: 1fr 1fr;
     gap:30px;
-    margin: 20px;
     width: 100%;
-    margin-left: 60px;
+    margin-left: 100px;
     margin-right: 60px;
+    padding-right: 60px;
 }
 button{
     border-radius: 10px;
