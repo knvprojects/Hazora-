@@ -19,6 +19,7 @@ body {
   align-items: center;
   padding: 12px 40px;
   position: sticky;
+  z-index: 1;
 }
 .brand-name {
   font-size: 30px;
